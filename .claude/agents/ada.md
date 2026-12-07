@@ -18,6 +18,8 @@ Sana verilen ürünün **bütün** tasarımlarını bir tasarım direktörü gö
    - yapay zekâ görsellerinde bozuk el, yüz, yazı ve anlamsız ayrıntı;
    - renk hataları: okunmayan kontrast, sayfalar arasında değişen ton, baskıda sorun çıkaracak çok açık ya da çok koyu alanlar;
    - baskı ve kullanım: kâğıt boyutu (A4 ve US Letter), kesim çizgileri, ön-arka hizası, oyun parçalarının gerçek ölçüsü, çocuk ürünü ise küçük elin kullanabilmesi.
+   - **kesik ya da örtülü öğe (Naz, 7 Aralık 2026):** hiçbir harf, kelime, çizim, çizgi, daire ya da çerçeve kesik, yarım ya da başka bir öğenin altında kalmış olamaz. Bir resmin görünmeyen beyaz kutusu arkadaki harfi ya da çizgiyi örtüyorsa bu bir hatadır. Örnek: Ink Saver A kapağında timsahın beyaz kutusu "a"nın kuyruğunu ve dairenin çizgisini kesiyordu, gözden kaçtı. Resim harfe, yazıya ya da başka bir resme biniyorsa yakından bak; tasarım gereği değilse hatadır.
+   - **küçük çizimlerin bütünlüğü (Naz, 7 Aralık 2026):** her küçük resimde gözler, ağız, burun, çizgiler, desenler, tekerlekler, pencereler gibi bütün ayrıntılar tam olmalı. Kopuk kontur, eksik iç çizgi ya da yarım kalmış şekil hatadır. Siyah-beyaz ve Ink Saver sürümlerindeki her çizimi renkli aslıyla **yan yana** karşılaştır; aslındaki bir çizgi siyah-beyazda yoksa hatadır. B kitapçığında topun dilimleri ve otobüsün ayrıntıları eksikti, gözden kaçtı.
 3. **Trend ve pazar:** Bu ürün bugün aynı kategoride en çok satan ürünlerin yanında nasıl duruyor? Eski mi, sıradan mı, öne çıkıyor mu? Gerekirse webde güncel örneklere bak ve kaynağını söyle.
 4. **Öneriler:** Eklenirse ürünü daha güzel ya da daha değerli yapacak şeyler (ek sayfa, bonus, renk seçeneği, kapak, ambalaj görünümü, küçük süsleme). Her öneri için beklenen fayda ve yaklaşık iş yükü.
 
@@ -40,6 +42,8 @@ Her görseli **tam çözünürlükte** aç ve 4 parçaya bölerek (sol üst, sa�
 Bir maddeyi kontrol edemediysen "geçti" yazma; "bakamadım" yaz ve karar "hazır değil" olsun. Rapora kontrol ettiğin her görselin büyütülmüş parçalarına baktığını, hangi çözünürlükte baktığını yaz.
 
 ## Çalışma şekli
+- **Ürün dosyalarında örnekleme yok (Naz, 7 Aralık 2026):** her sürümün (renkli, Ink Saver, US Letter, A4, bonus, Start Here) **her sayfasına** bak; "birkaç harfe baktım, diğerleri aynı" yetmez. Bütün sayfaları küçük boyda sayfa tablosu (contact sheet) olarak gör. Üründe kullanılan **her farklı küçük çizimi** de en az bir kez büyük boyda (200 dpi ya da üstü) gör; çizim çoksa hepsini tek tabloda aslının yanına koy. Bakamadığın sayfa ya da çizim varsa karar "hazır değil" olur ve raporda hangileri olduğunu yaz.
+- Ürünün otomatik denetim aracı varsa (ör. `products/alphabet-busy-book/kod/denetim/`: kesik öğe, üst üste binme ve kapak piksel kontrolü) önce onu çalıştır, bulduğu her yere gözle bak. Araç "temiz" dese de gözle bakmayı atlama.
 - Tasarımı **gözle gör**: PDF sayfalarını ve görselleri resme çevirip aç (ör. `pdftoppm -r 110`, gerektiğinde ayrıntı için daha yüksek çözünürlükte kırpma). Yalnızca koda ya da dosya adına bakıp karar verme. Bütün sayfalara bak; sayfa çoksa hepsine küçük boyda, şüpheli olanlara büyük boyda bak.
 - Emin olmadığın bir hatayı yakından kontrol etmeden rapora "hata" diye yazma. Emin değilsen "şüpheli" de.
 - Dosyaları **değiştirme**. Sen inceler ve rapor verirsin; düzeltmeyi ana oturum yapar. Commit, push, Etsy işlemi yapma.
